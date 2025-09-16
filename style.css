@@ -1,0 +1,39 @@
+:root{
+  --bg:#e7f6ff;
+  --panel:#ffffff;
+  --accent:#f6b93b;
+  --accent-dark:#d99a2a;
+  --text:#0b3d91;
+  --muted:#5b6b8a;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:linear-gradient(90deg,#0b65d1,#2556a7);color:white;}
+.brand{font-weight:700;font-size:18px}
+.brand .xan{background:linear-gradient(90deg,#ffd54f,#ffb300);padding:4px 8px;border-radius:6px;color:#3b2a00;margin-left:6px}
+
+.wrap{display:flex;gap:16px;max-width:1100px;margin:20px auto;padding:0 16px;}
+.panel{background:var(--panel);border-radius:10px;box-shadow:0 6px 18px rgba(10,20,40,0.06);padding:16px;flex:1}
+.panel.left{max-width:320px;display:flex;flex-direction:column;gap:12px}
+.stats{display:flex;flex-direction:column;gap:8px;font-weight:600;color:var(--muted);}
+.buttons{display:flex;gap:8px;flex-wrap:wrap}
+.btn{padding:10px 14px;border-radius:8px;border:none;background:#eef4ff;color:var(--text);cursor:pointer}
+.btn.primary{background:var(--accent);color:#3b2a00;font-weight:700;box-shadow:0 6px 12px rgba(217,154,42,0.16)}
+.hint{font-size:13px;color:var(--muted)}
+
+.panel.game{flex:2;display:flex;align-items:center;justify-content:center}
+.gameArea{position:relative;width:100%;height:600px;max-width:900px;background:linear-gradient(180deg,#ffffff,#f0f8ff);border-radius:10px;overflow:hidden;border:3px solid rgba(11,61,145,0.06)}
+
+#gameCanvas{width:100%;height:100%;display:block; background:linear-gradient(180deg,#fef9e7,#fff7d9);}
+.collector{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);width:160px;height:28px;background:linear-gradient(90deg,var(--accent),var(--accent-dark));border-radius:16px;display:flex;align-items:center;justify-content:center;color:#3b2a00;font-weight:700}
+
+.message{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);background:rgba(0,0,0,0.6);color:white;padding:14px 20px;border-radius:10px;display:none;font-weight:700}
+
+.coin{position:absolute;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#3b2a00;background:radial-gradient(circle at 30% 30%, #ffd54f,#ffc107 70%);box-shadow:0 6px 14px rgba(0,0,0,0.12);font-size:14px;user-select:none;pointer-events:none}

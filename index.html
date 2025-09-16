@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Collect XAN Token (Clone)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Collect <span class="xan">XAN</span> Token</div>
+    <div class="controls-mobile">Press SPACE to Start/Stop</div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel left">
+      <div class="stats">
+        <div>Time: <span id="timer">0</span>s</div>
+        <div>Points: <span id="score">0</span></div>
+        <div>Level: <span id="level">1</span></div>
+      </div>
+
+      <div class="buttons">
+        <button id="startBtn" class="btn primary">Start</button>
+        <button id="stopBtn" class="btn">Stop</button>
+        <button id="restartBtn" class="btn">Restart</button>
+      </div>
+
+      <p class="hint">Move with mouse or ← → keys. SPACE = Start/Stop.</p>
+    </section>
+
+    <section class="panel game">
+      <div id="gameArea" class="gameArea">
+        <canvas id="gameCanvas"></canvas>
+        <div id="collector" class="collector">COLLECT</div>
+        <div id="message" class="message"></div>
+      </div>
+    </section>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>

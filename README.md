@@ -57,11 +57,13 @@ Smooth Transition: Auto starts next round after Win or Game Over.
 
 
 📂 𝐅𝐢𝐥𝐞 𝐒𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞
+
 collect_xan_clone_fixed/
 │── index.html      # Main game file
 │── style.css       # Game styling
 │── script.js       # Game logic
 │── README.md       # Instructions (this file)
+
 
 🚀 𝐇𝐨𝐰 𝐭𝐨 𝐑𝐮𝐧
 
